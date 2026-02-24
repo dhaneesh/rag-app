@@ -1,0 +1,10 @@
+langchain
+langchain-core
+langchain-openai
+langchain-pinecone
+pinecone-client
+openai
+python-dotenv
+pandas
+streamlit
+tiktoken
